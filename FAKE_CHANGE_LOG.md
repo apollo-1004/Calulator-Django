@@ -2,3 +2,4 @@
 2023-03-18 18:30:05 +0000 - Resolved performance bottleneck in database queries
 2023-03-18 09:52:20 +0000 - Fixed issue with file downloads
 2023-03-18 09:57:03 +0000 - Fixed security vulnerability
+2023-03-20 16:46:29 +0000 - Added support for web sockets
