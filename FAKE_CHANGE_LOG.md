@@ -6,3 +6,4 @@
 2023-03-20 12:29:41 +0000 - Updated configuration settings
 2023-03-20 08:28:44 +0000 - Implemented RESTful API endpoints
 2023-03-23 13:07:38 +0000 - Fixed XSS vulnerability
+2023-03-23 16:30:44 +0000 - Implemented email verification for user registration
