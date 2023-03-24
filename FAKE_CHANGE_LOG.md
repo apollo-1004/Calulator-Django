@@ -8,3 +8,4 @@
 2023-03-23 13:07:38 +0000 - Fixed XSS vulnerability
 2023-03-23 16:30:44 +0000 - Implemented email verification for user registration
 2023-03-24 13:08:14 +0000 - Added support for file uploads
+2023-03-24 19:12:00 +0000 - Fixed issue with file permissions
