@@ -22,3 +22,4 @@
 2023-04-04 14:42:10 +0000 - Added support for geolocation
 2023-04-04 15:24:54 +0000 - Fixed race condition in concurrent processes
 2023-04-07 10:43:27 +0000 - Fixed XSS vulnerability
+2023-04-07 15:12:04 +0000 - Implemented audit logging
