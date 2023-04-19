@@ -28,3 +28,4 @@
 2023-04-08 08:20:06 +0000 - Implemented email verification for user registration
 2023-04-09 18:49:31 +0000 - Updated error messages for clarity
 2023-04-09 13:34:33 +0000 - Resolved merge conflicts
+2023-04-19 11:34:03 +0000 - Fixed issue with CSRF protection
