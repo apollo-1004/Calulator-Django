@@ -33,3 +33,4 @@
 2023-04-23 14:15:03 +0000 - Refactored JavaScript code for better modularity
 2023-04-23 11:21:44 +0000 - Added support for OAuth authentication
 2023-04-29 11:59:48 +0000 - Added support for geolocation
+2023-04-30 13:09:31 +0000 - Refactored error handling logic
