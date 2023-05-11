@@ -45,3 +45,4 @@
 2023-05-10 20:07:43 +0000 - Added error handling for edge case
 2023-05-11 11:09:27 +0000 - Documented API endpoints
 2023-05-11 12:52:54 +0000 - Fixed issue with infinite scroll
+2023-05-11 09:06:58 +0000 - Implemented backup and restore functionality
