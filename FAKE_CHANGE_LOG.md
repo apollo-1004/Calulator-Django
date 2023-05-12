@@ -47,3 +47,4 @@
 2023-05-11 12:52:54 +0000 - Fixed issue with infinite scroll
 2023-05-11 09:06:58 +0000 - Implemented backup and restore functionality
 2023-05-11 09:31:31 +0000 - Added support for web sockets
+2023-05-12 17:29:18 +0000 - Added error handling for edge case
