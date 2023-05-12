@@ -49,3 +49,4 @@
 2023-05-11 09:31:31 +0000 - Added support for web sockets
 2023-05-12 17:29:18 +0000 - Added error handling for edge case
 2023-05-12 08:21:32 +0000 - Updated documentation with examples
+2023-05-12 18:31:32 +0000 - Updated configuration settings
